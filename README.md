@@ -1,7 +1,7 @@
 # Tyler Bishop
 
 **QA Automation, SRE & Test Infrastructure Engineer** · Dallas–Fort Worth, TX  
-[LinkedIn](https://www.linkedin.com/in/tyler-bishop-softwaredev) · [Clearlist (65 Releases)](https://github.com/tylerbishop991/clearlist) · [Playwright Mutation Gate](https://github.com/tylerbishop991/playwright-mutation-gate)
+[LinkedIn](https://www.linkedin.com/in/tyler-bishop-softwaredev) · [Clearlist (65 Releases)](https://github.com/tylerbishop991/clearlist) · [Playwright Mutation Gate](https://github.com/tylerbishop991/playwright-mutation-gate) · [Agent Guardrails Kit](https://github.com/tylerbishop991/agent-guardrails-kit)
 
 4 years on Verizon's MTAS C#-to-Java migration (100,000+ XML differential test cycles at 99.9% accuracy) and 8 months solo-covering three high-volume pre-production AWS EKS / Kubernetes batch environments with zero downtime.
 
@@ -18,7 +18,7 @@ Outside of enterprise telecom QA and SRE operations, I build **hermetic CI/CD ga
 | **Real-Time Linux, C11 Replay & ML Parity** | 4-daemon Ubuntu `systemd` + Caddy TLS execution platform with ACID SQLite reconciliation, kernel-immutable `ext4 chattr +i` fail-closed locks, compiled `gcc -O3` C11/OpenMP/zlib `ctypes` replay libraries, ephemeral A100-80GB PyTorch ensemble training, and `scikit-learn`/`SciPy` calibration | **723 automated tests**, **69 historical-bug selftests**, **60/60 bit-exact WebSocket replays**, **67× speedup** (`15m44s → 12s` across 30M+ records), **SHA-256 GPU-to-CPU parity (`<5e-4`)**, `0` orphaned cloud GPU pods |
 | **Local GPU Inference & Fidelity Gates** | Zero-dependency Node.js CUDA 12.4 `llama.cpp` 12B GGUF runner with live `nvidia-smi` VRAM probing, automatic quantization fallback, Flash Attention, Q8 KV caching, and post-inference regression verification | Eliminated **>300s WDDM VRAM thrashing down to ~60s** on 8 GB RTX 3070 Ti; caught **8+ quantization SQL/topology regressions** pre-release |
 | **Full-Stack TypeScript State Machines & Payments** | Fastify + PostgreSQL (Supabase) + Stripe Checkout/Webhooks + Zod boot validation + explicit order escrow finite state machine with automated state-transition tests | Deterministic state-machine transition coverage + signed webhook verification |
-| **Maker-Checker & Mechanical AI Governance** | File-scoped Claude Code agents (`writer` vs `reviewer`/`critic`), `PreToolUse` policy locks, `PostToolUse` 3,100-line AST symbol indexing, single-writer concurrency queues, SHA hash drift detection, and bounded-budget Python review runners | Zero unverified claims or unauthorized policy bypasses; deterministic code gates fail closed |
+| **Maker-Checker & Mechanical AI Governance** | [**`agent-guardrails-kit`**](https://github.com/tylerbishop991/agent-guardrails-kit) — File-scoped Claude Code skills (`writer` vs `reviewer`/`critic`), mechanical `PreToolUse` policy locks, `PostToolUse` AST symbol indexing, single-writer concurrency queues, SHA hash drift detection, and bounded-budget Python review runners | Zero dependencies; deterministic fail-closed policy hooks, 64k read/tool/time caps, and cross-OS CI |
 
 ---
 
