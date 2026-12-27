@@ -20,6 +20,8 @@ When not running enterprise telecom QA and pre-production SRE operations, I writ
 | **Full-Stack TypeScript State Machines & Payments** | Fastify + PostgreSQL (Supabase) + Stripe Checkout/Webhooks + Zod boot validation + explicit order escrow finite state machine with automated state-transition tests | Deterministic state-machine transition coverage + signed webhook verification |
 | **Maker-Checker & Mechanical AI Governance** | [**`agent-guardrails-kit`**](https://github.com/tylerbishop991/agent-guardrails-kit) — File-scoped Claude Code skills (`writer` vs `reviewer`/`critic`), mechanical `PreToolUse` policy locks, `PostToolUse` AST symbol indexing, single-writer concurrency queues, SHA hash drift detection, and bounded-budget Python review runners | Zero dependencies; deterministic fail-closed policy hooks, 64k read/tool/time caps, and cross-OS CI |
 
+> **Private vs. Public Scope:** My live execution daemons, ML training pipelines, and payment backends stay in private repos because they hold active strategies, infrastructure configs, and unreleased product code. Rather than leave a blank GitHub profile, I open-sourced the reusable engineering spine underneath them (hermetic CI/CD, Playwright fault-injection gates, and fail-closed agent hooks) so you can inspect how I actually write tests, wire CI, and lock down systems.
+
 ---
 
 ## Core Stack
