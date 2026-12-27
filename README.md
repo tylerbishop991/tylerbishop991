@@ -3,9 +3,9 @@
 **QA Automation, SRE & Test Infrastructure Engineer** · Dallas–Fort Worth, TX  
 [LinkedIn](https://www.linkedin.com/in/tyler-bishop-softwaredev) · [Clearlist (65 Releases)](https://github.com/tylerbishop991/clearlist) · [Playwright Mutation Gate](https://github.com/tylerbishop991/playwright-mutation-gate) · [Agent Guardrails Kit](https://github.com/tylerbishop991/agent-guardrails-kit)
 
-4 years on Verizon's MTAS C#-to-Java migration (100,000+ XML differential test cycles at 99.9% accuracy) and 8 months solo-covering three high-volume pre-production AWS EKS / Kubernetes batch environments with zero downtime.
+4 years on Verizon's MTAS C#-to-Java migration (100,000+ XML differential test cycles at 99.9% accuracy) and 8 months single-handedly covering three high-volume pre-production AWS EKS and Kubernetes batch environments with zero downtime.
 
-Outside of enterprise telecom QA and SRE operations, I build **hermetic CI/CD gates, fault-injection mutation suites, high-throughput C11/Python replay validators, ML training/parity pipelines, and fail-closed Linux systems**.
+When not running enterprise telecom QA and pre-production SRE operations, I write **hermetic CI/CD gates, fault-injection mutation test suites, high-throughput C11 and Python replay validators, ML training and parity pipelines, and fail-closed Linux systems**.
 
 ---
 
